@@ -1,0 +1,9 @@
+# Ignore sensitive files
+credentials.json
+token.json
+.env
+
+# Ignore system files and logs
+__pycache__/
+*.log
+.DS_Store
